@@ -135,4 +135,9 @@ with torch.no_grad():
 
 print("Generated text:", decode(idx[0].tolist()))
 
+# A small mask for three token positions.
+mask = torch.tril(torch.ones(3, 3))
+
+print("Causal mask:")
+print(mask)
 
